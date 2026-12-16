@@ -1688,6 +1688,23 @@ entries:
       version: 0.0.1
   mgnl:
     - apiVersion: v2
+      appVersion: 4.5.0
+      created: "2026-12-16T15:51:51.218587923Z"
+      description: Run Magnolia CMS on Kubernetes in production
+      digest: 410333091b41214916992a730ae2637146b70b64b36feb147aef77d8c346c7dc
+      home: https://github.com/neoskop/mgnl-on-k8s
+      maintainers:
+        - email: diekmann@neoskop.de
+          name: Arne Diekmann
+          url: https://www.neoskop.de
+      name: mgnl
+      sources:
+        - https://github.com/neoskop/mgnl-on-k8s
+      type: application
+      urls:
+        - https://github.com/neoskop/mgnl-on-k8s/releases/download/mgnl-4.5.0/mgnl-4.5.0.tgz
+      version: 4.5.0
+    - apiVersion: v2
       appVersion: 4.4.0
       created: "2026-12-04T11:19:40.143915435Z"
       description: Run Magnolia CMS on Kubernetes in production
@@ -3766,4 +3783,4 @@ entries:
       urls:
         - https://github.com/neoskop/mgnl-on-k8s/releases/download/mgnl-0.0.2/mgnl-0.0.2.tgz
       version: 0.0.2
-generated: "2026-12-10T21:07:51.101480089+00:00"
+generated: "2026-12-16T15:53:07.352633185+00:00"
